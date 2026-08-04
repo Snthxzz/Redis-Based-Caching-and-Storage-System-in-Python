@@ -20,5 +20,5 @@ data_formatada = data_atual.strftime('%Y-%m-%d')
 print(data_formatada)
 
 redis_repository.insert_hash_ex(data_formatada, "banana", 3.12, 40)
-redis_repository.insert_hash(data_formatada, "buceta", 4.10,)
+redis_repository.insert_hash(data_formatada, "abacate", 4.10,)
 redis_repository.insert_hash(data_formatada, "uva", 10.10,)
